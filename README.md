@@ -1,6 +1,6 @@
 <i>Hello! 
 <br>
-My name is Jennie and I'm a fullstack web developer student</i> ✨
+My name is Jennie and I'm a fullstack web developer student based in Stockholm</i> ✨
 
 <!--
 **jenjen-codes/jenjen-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
